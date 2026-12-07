@@ -107,7 +107,7 @@
       <div class="brand">Look <span>Again</span></div>
       <div class="tagline">A field guide for whatever is in front of you.</div>
     </div>
-    <polli-connect budget="1" expiry="1" models="google/gemini-3.7-flash,qwen/qwen3-vl-30b-a3b-instruct,openai/tts-1"></polli-connect>
+    <polli-connect budget="1" expiry="1" models="openai/gpt-5.4-nano,moonshotai/kimi-k3.1-pro,openai/tts-1"></polli-connect>
   </header>
 
   <main>
@@ -169,8 +169,8 @@
   const answers = $("answers"), note = $("note"), toastEl = $("toast");
   const connect = document.querySelector("polli-connect");
 
-  const VISION_PRIMARY = "google/gemini-3.7-flash";
-  const VISION_FALLBACK = "qwen/qwen3-vl-30b-a3b-instruct";
+  const VISION_PRIMARY = "openai/gpt-5.4-nano";
+  const VISION_FALLBACK = "moonshotai/kimi-k3.1-pro";
   const SYSTEM = "You are a patient field guide. The user points a camera at something. Answer in 2-4 short sentences. Name what you can actually see, give one concrete visual detail that supports it, and say when you are unsure. No lists, no markdown, no emoji. If the photo cannot answer the question, say so plainly.";
 
   let stream = null;

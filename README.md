@@ -34,7 +34,7 @@ ask a question, and it is never uploaded anywhere else. The access key lives in
 
 | Step | Model | Endpoint |
 |---|---|---|
-| Answer a question about the photo | `google/gemini-3.7-flash`, falling back to `qwen/qwen3-vl-30b-a3b-instruct` | `POST /v1/chat/completions` |
+| Answer a question about the photo | `openai/gpt-5.4-nano`, falling back to `moonshotai/kimi-k3.1-pro` | `POST /v1/chat/completions` |
 | Read an answer aloud | `openai/tts-1` (`nova`) | `GET /audio/{text}` |
 
 Sign-in uses the `<polli-connect>` drop-in, so no App Key and no pasted keys.
